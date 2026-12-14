@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl" style="--primary:#4a2a5e;--accent:#c2607a;--bg:#fbf7f9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نور عبد الرحمن — مصممة جرافيك</title>
+<meta name="description" content="هوية بصرية وسوشيال ميديا لبراندات صغيرة تبدأ من الصفر.">
+<meta property="og:title" content="نور عبد الرحمن — مصممة جرافيك">
+<meta property="og:description" content="هوية بصرية وسوشيال ميديا لبراندات صغيرة تبدأ من الصفر.">
+<meta property="og:type" content="profile">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div class="wrap">
+  <p class="demo-banner">صفحة تجريبية: الاسم والأعمال هنا وهمية، الغرض منها عرض شكل النموذج فقط.</p>
+  <header class="cover">
+    <button class="icon-btn" id="theme-btn" type="button" aria-label="الوضع الليلي">◐</button>
+    <p class="cover-role">مصممة جرافيك</p>
+  </header>
+
+  <section class="hero">
+    <div class="avatar" aria-hidden="true">ن</div>
+    <div class="hero-id">
+      <h1>نور عبد الرحمن</h1>
+      <p class="hero-role">مصممة جرافيك</p>
+      <p class="tagline">هوية بصرية وسوشيال ميديا لبراندات صغيرة تبدأ من الصفر.</p>
+      <div class="meta">
+        <span class="pill">متاح لمشاريع جديدة</span>
+        <span>الإسكندرية، مصر</span>
+        <span class="meta-sep" aria-hidden="true"></span><span>الرد خلال يومين</span>
+      </div>
+      
+    </div>
+    <div class="hero-cta"><a class="btn btn-primary" href="#contact">راسلني</a></div>
+  </section>
+
+  <ul class="stats"><li><strong>24</strong><span>هوية بصرية</span></li><li><strong>3</strong><span>سنوات خبرة</span></li><li><strong>6</strong><span>قطاعات</span></li></ul>
+
+  <section class="block" id="about">
+    <h2>نبذة</h2>
+    <div class="bio"><p>مصممة جرافيك، بشتغل مع البراندات الصغيرة اللي لسه بتبدأ: لوجو، ألوان، خطوط، وقوالب سوشيال ميديا تستخدمها من أول يوم.</p><p>بحب التصميم البسيط اللي يوصل الرسالة بسرعة، وبسلم ملفات منظمة يقدر صاحب البراند يشتغل عليها بنفسه.</p></div>
+  </section>
+
+  <section class="block" id="work">
+    <h2>أعمالي</h2>
+    <div class="grid">
+      <article class="card">
+      <div class="card-img card-img-empty" aria-hidden="true"><span>ه</span></div>
+      <div class="card-body">
+        
+        <h3>هوية براند مخبوزات</h3>
+        <p>اسم ولوجو وألوان وقوالب منشورات، لنشاط بيبدأ من مطبخ صغير.</p>
+        <ul class="tags"><li>هوية بصرية</li><li>لوجو</li></ul>
+        <span class="card-link card-link-muted">بدون رابط</span>
+      </div>
+    </article>
+      <article class="card">
+      <div class="card-img card-img-empty" aria-hidden="true"><span>ح</span></div>
+      <div class="card-body">
+        
+        <h3>حملة سوشيال ميديا</h3>
+        <p>12 منشورا لشهر واحد: تصميم موحد، نصوص قصيرة، ومقاسات جاهزة.</p>
+        <ul class="tags"><li>سوشيال ميديا</li><li>قوالب</li></ul>
+        <span class="card-link card-link-muted">بدون رابط</span>
+      </div>
+    </article>
+      <article class="card">
+      <div class="card-img card-img-empty" aria-hidden="true"><span>د</span></div>
+      <div class="card-body">
+        
+        <h3>دليل استخدام الهوية</h3>
+        <p>ملف واحد يشرح الألوان والخطوط والمسافات، لأي حد يشتغل على البراند بعدين.</p>
+        <ul class="tags"><li>دليل</li><li>هوية</li></ul>
+        <span class="card-link card-link-muted">بدون رابط</span>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  
+
+  <section class="block contact" id="contact">
+      <h2>عندك براند جديد؟</h2>
+      <p class="lead">ابعتلي اسم النشاط ومجال الشغل، وأرد عليك بالتفاصيل.</p>
+      
+    </section>
+</div>
+<footer class="foot">
+  <span>نور عبد الرحمن</span>
+  <span>مصممة جرافيك</span>
+</footer>
+<script>
+(function () {
+  var root = document.documentElement, key = "pf-theme";
+  try { var saved = localStorage.getItem(key); if (saved) root.setAttribute("data-theme", saved); } catch (e) {}
+  var btn = document.getElementById("theme-btn");
+  if (btn) btn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { localStorage.setItem(key, next); } catch (e) {}
+    btn.setAttribute("aria-label", next === "dark" ? "الوضع الفاتح" : "الوضع الليلي");
+  });
+})();
+</script>
+</body>
+</html>
